@@ -1,0 +1,26 @@
+[
+    {
+        "amount": 200.0,
+        "category": "Present",
+        "note": "No data about this expense was provided",
+        "date": "2025-10-10"
+    },
+    {
+        "amount": 25.0,
+        "category": "Food",
+        "note": "Burger from Damsa's",
+        "date": "2025-11-12"
+    },
+    {
+        "amount": 50.0,
+        "category": "Pizza",
+        "note": "No data about this expense was provided",
+        "date": "2020-17-12"
+    },
+    {
+        "amount": 34.0,
+        "category": "Food",
+        "note": "No data about this expense was provided",
+        "date": "2025-23-14"
+    }
+]
